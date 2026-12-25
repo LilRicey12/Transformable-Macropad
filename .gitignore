@@ -1,0 +1,13 @@
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# Generated files and local environments
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.pio/
