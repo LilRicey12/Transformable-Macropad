@@ -33,14 +33,6 @@ Why did I choose it?
 
 Consider performance, reliability, simplicity, cost, appearance, component availability, and ease of construction.
 
-## Calculations and Predictions
-
-**Calculation or prediction:**
-
-**Expected result:**
-
-**Actual result:**
-
 ## Testing
 
 **What was tested:**
@@ -98,7 +90,7 @@ What parts, tools, or information will I need?
 * Schematics:
 * Calculations:
 * Test results:
-* Photos:
+* Media:
 * Other:
 
 ## Session Summary
